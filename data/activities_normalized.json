@@ -7395,5 +7395,18 @@
     "start_date_local": "2026-11-22T10:10:38Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 6661.7,
+    "elevation_gain": 35.0,
+    "id": "21156490414",
+    "moving_time": 2420.0,
+    "name": "Lauf am Nachmittag",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-28T17:10:51Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
