@@ -7408,5 +7408,18 @@
     "start_date_local": "2026-11-28T17:10:51Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-11-30",
+    "distance": 31396.7,
+    "elevation_gain": 48.0,
+    "id": "21180539903",
+    "moving_time": 3626.0,
+    "name": "Zwift - Steady Zone 2 Block",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-11-30T19:39:40Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
