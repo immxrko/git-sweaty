@@ -7421,5 +7421,57 @@
     "start_date_local": "2026-11-30T19:39:40Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 38848.6,
+    "elevation_gain": 59.0,
+    "id": "21203953959",
+    "moving_time": 4229.0,
+    "name": "Zwift - 70min@Z2",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-02T16:35:16Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 7312.6,
+    "elevation_gain": 42.0,
+    "id": "21205005585",
+    "moving_time": 2609.0,
+    "name": "Abendlauf",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-02T18:28:12Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21215017332",
+    "moving_time": 1258.0,
+    "name": "Core + Mobility",
+    "raw_activity_type": "Workout",
+    "raw_type": "HighIntensityIntervalTraining",
+    "start_date_local": "2026-12-03T15:27:16Z",
+    "type": "HighIntensityIntervalTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 5033.6,
+    "elevation_gain": 23.0,
+    "id": "21215477320",
+    "moving_time": 1806.0,
+    "name": "Lauf am Nachmittag",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-03T16:06:48Z",
+    "type": "Run",
+    "year": 2026
   }
 ]

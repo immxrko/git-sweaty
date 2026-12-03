@@ -5138,6 +5138,42 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21180539903",
       "year": 2026
+    },
+    {
+      "date": "2026-12-02",
+      "hour": 16,
+      "name": "Zwift - 70min@Z2",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21203953959",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-02",
+      "hour": 18,
+      "name": "Abendlauf",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21205005585",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-03",
+      "hour": 15,
+      "name": "Core + Mobility",
+      "subtype": "HighIntensityIntervalTraining",
+      "type": "HighIntensityIntervalTraining",
+      "url": "https://www.strava.com/activities/21215017332",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-03",
+      "hour": 16,
+      "name": "Lauf am Nachmittag",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21215477320",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -6588,6 +6624,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 904.0
+        },
+        "2026-12-03": {
+          "activity_ids": [
+            "21215017332"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1258.0
         }
       },
       "Ride": {
@@ -7547,6 +7592,24 @@
           "distance": 6661.7,
           "elevation_gain": 35.0,
           "moving_time": 2420.0
+        },
+        "2026-12-02": {
+          "activity_ids": [
+            "21205005585"
+          ],
+          "count": 1,
+          "distance": 7312.6,
+          "elevation_gain": 42.0,
+          "moving_time": 2609.0
+        },
+        "2026-12-03": {
+          "activity_ids": [
+            "21215477320"
+          ],
+          "count": 1,
+          "distance": 5033.6,
+          "elevation_gain": 23.0,
+          "moving_time": 1806.0
         }
       },
       "Soccer": {
@@ -8950,6 +9013,15 @@
           "distance": 31396.7,
           "elevation_gain": 48.0,
           "moving_time": 3626.0
+        },
+        "2026-12-02": {
+          "activity_ids": [
+            "21203953959"
+          ],
+          "count": 1,
+          "distance": 38848.6,
+          "elevation_gain": 59.0,
+          "moving_time": 4229.0
         }
       },
       "Walk": {
@@ -10267,7 +10339,7 @@
       }
     }
   },
-  "generated_at": "2026-12-02T12:52:02.165830+00:00",
+  "generated_at": "2026-12-03T17:01:02.656131+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/172056440",
   "repo": "immxrko/git-sweaty",
