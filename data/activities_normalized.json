@@ -7499,5 +7499,31 @@
     "start_date_local": "2026-12-06T15:44:16Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-07",
+    "distance": 31149.2,
+    "elevation_gain": 47.0,
+    "id": "21259839518",
+    "moving_time": 3617.0,
+    "name": "Zwift - 1h@Z2",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-07T12:11:24Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-07",
+    "distance": 7244.1,
+    "elevation_gain": 40.0,
+    "id": "21262665470",
+    "moving_time": 2678.0,
+    "name": "Lauf am Nachmittag",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-07T17:01:15Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
