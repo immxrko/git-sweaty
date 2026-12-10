@@ -7538,5 +7538,18 @@
     "start_date_local": "2026-12-08T14:32:52Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-09",
+    "distance": 28733.2,
+    "elevation_gain": 46.0,
+    "id": "21287135411",
+    "moving_time": 3350.0,
+    "name": "Zwift - 1h@Z2",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-09T16:08:43Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
