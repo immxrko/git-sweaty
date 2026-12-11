@@ -5228,6 +5228,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21287135411",
       "year": 2026
+    },
+    {
+      "date": "2026-12-10",
+      "hour": 16,
+      "name": "Fu\u00dfball am Nachmittag",
+      "subtype": "Soccer",
+      "type": "Soccer",
+      "url": "https://www.strava.com/activities/21298579991",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -7785,6 +7794,15 @@
           "distance": 8000.0,
           "elevation_gain": 0.0,
           "moving_time": 5400.0
+        },
+        "2026-12-10": {
+          "activity_ids": [
+            "21298579991"
+          ],
+          "count": 1,
+          "distance": 301.4,
+          "elevation_gain": 0.0,
+          "moving_time": 2628.0
         }
       },
       "Swim": {
@@ -10447,7 +10465,7 @@
       }
     }
   },
-  "generated_at": "2026-12-10T05:28:50.308288+00:00",
+  "generated_at": "2026-12-11T07:27:32.285781+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/172056440",
   "repo": "immxrko/git-sweaty",
