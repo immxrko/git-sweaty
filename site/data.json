@@ -5255,6 +5255,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21309223675",
       "year": 2026
+    },
+    {
+      "date": "2026-12-12",
+      "hour": 15,
+      "name": "Zwift - Easy Hour",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21321475547",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -9157,6 +9166,15 @@
           "distance": 28733.2,
           "elevation_gain": 46.0,
           "moving_time": 3350.0
+        },
+        "2026-12-12": {
+          "activity_ids": [
+            "21321475547"
+          ],
+          "count": 1,
+          "distance": 30152.9,
+          "elevation_gain": 47.0,
+          "moving_time": 3615.0
         }
       },
       "Walk": {
@@ -10501,7 +10519,7 @@
       }
     }
   },
-  "generated_at": "2026-12-12T07:23:37.924221+00:00",
+  "generated_at": "2026-12-13T05:49:27.894694+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/172056440",
   "repo": "immxrko/git-sweaty",
