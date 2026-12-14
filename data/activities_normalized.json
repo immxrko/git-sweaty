@@ -7603,5 +7603,18 @@
     "start_date_local": "2026-12-12T15:52:07Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 8091.1,
+    "elevation_gain": 46.0,
+    "id": "21335842068",
+    "moving_time": 2802.0,
+    "name": "Abendlauf",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-13T19:50:48Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
