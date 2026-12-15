@@ -5273,6 +5273,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21335842068",
       "year": 2026
+    },
+    {
+      "date": "2026-12-14",
+      "hour": 15,
+      "name": "Gewichtstraining am Nachmittag",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21343179331",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -10421,6 +10430,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 3660.0
+        },
+        "2026-12-14": {
+          "activity_ids": [
+            "21343179331"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3358.0
         }
       },
       "Workout": {
@@ -10537,7 +10555,7 @@
       }
     }
   },
-  "generated_at": "2026-12-14T05:26:24.747162+00:00",
+  "generated_at": "2026-12-15T11:50:30.740862+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/172056440",
   "repo": "immxrko/git-sweaty",
