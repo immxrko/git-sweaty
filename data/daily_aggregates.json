@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:30:03.639446+00:00",
+  "generated_at": "2026-12-17T19:31:07.982216+00:00",
   "years": {
     "2025": {
       "Ride": {
@@ -2461,6 +2461,15 @@
           "distance": 8091.1,
           "elevation_gain": 46.0,
           "moving_time": 2802.0
+        },
+        "2026-12-17": {
+          "activity_ids": [
+            "21375849090"
+          ],
+          "count": 1,
+          "distance": 6326.4,
+          "elevation_gain": 33.0,
+          "moving_time": 2258.0
         }
       },
       "Soccer": {
@@ -5164,6 +5173,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 3358.0
+        },
+        "2026-12-17": {
+          "activity_ids": [
+            "21378825917"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3399.0
         }
       },
       "Workout": {

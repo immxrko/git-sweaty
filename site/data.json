@@ -5291,6 +5291,24 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21356150091",
       "year": 2026
+    },
+    {
+      "date": "2026-12-17",
+      "hour": 11,
+      "name": "Mittagslauf",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21375849090",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-17",
+      "hour": 16,
+      "name": "Gewichtstraining am Nachmittag",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21378825917",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -7754,6 +7772,15 @@
           "distance": 8091.1,
           "elevation_gain": 46.0,
           "moving_time": 2802.0
+        },
+        "2026-12-17": {
+          "activity_ids": [
+            "21375849090"
+          ],
+          "count": 1,
+          "distance": 6326.4,
+          "elevation_gain": 33.0,
+          "moving_time": 2258.0
         }
       },
       "Soccer": {
@@ -10457,6 +10484,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 3358.0
+        },
+        "2026-12-17": {
+          "activity_ids": [
+            "21378825917"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3399.0
         }
       },
       "Workout": {
@@ -10573,7 +10609,7 @@
       }
     }
   },
-  "generated_at": "2026-12-16T22:30:03.651203+00:00",
+  "generated_at": "2026-12-17T19:31:07.990128+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/172056440",
   "repo": "immxrko/git-sweaty",
