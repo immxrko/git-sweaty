@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:31:07.982216+00:00",
+  "generated_at": "2026-12-18T19:29:48.463262+00:00",
   "years": {
     "2025": {
       "Ride": {
@@ -3936,6 +3936,15 @@
           "distance": 31655.2,
           "elevation_gain": 48.0,
           "moving_time": 3631.0
+        },
+        "2026-12-18": {
+          "activity_ids": [
+            "21389466505"
+          ],
+          "count": 1,
+          "distance": 31196.2,
+          "elevation_gain": 47.0,
+          "moving_time": 3623.0
         }
       },
       "Walk": {

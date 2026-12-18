@@ -5309,6 +5309,15 @@
       "type": "WeightTraining",
       "url": "https://www.strava.com/activities/21378825917",
       "year": 2026
+    },
+    {
+      "date": "2026-12-18",
+      "hour": 16,
+      "name": "Zwift - 1h@Z2",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21389466505",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -9247,6 +9256,15 @@
           "distance": 31655.2,
           "elevation_gain": 48.0,
           "moving_time": 3631.0
+        },
+        "2026-12-18": {
+          "activity_ids": [
+            "21389466505"
+          ],
+          "count": 1,
+          "distance": 31196.2,
+          "elevation_gain": 47.0,
+          "moving_time": 3623.0
         }
       },
       "Walk": {
@@ -10609,7 +10627,7 @@
       }
     }
   },
-  "generated_at": "2026-12-17T19:31:07.990128+00:00",
+  "generated_at": "2026-12-18T19:29:48.475048+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/172056440",
   "repo": "immxrko/git-sweaty",
