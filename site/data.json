@@ -5318,6 +5318,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21389466505",
       "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 14,
+      "name": "Ho Ho Holy Longrun",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21401262167",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -7790,6 +7799,15 @@
           "distance": 6326.4,
           "elevation_gain": 33.0,
           "moving_time": 2258.0
+        },
+        "2026-12-19": {
+          "activity_ids": [
+            "21401262167"
+          ],
+          "count": 1,
+          "distance": 29041.7,
+          "elevation_gain": 212.0,
+          "moving_time": 10572.0
         }
       },
       "Soccer": {
@@ -10627,7 +10645,7 @@
       }
     }
   },
-  "generated_at": "2026-12-18T19:29:48.475048+00:00",
+  "generated_at": "2026-12-19T19:00:04.735560+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/172056440",
   "repo": "immxrko/git-sweaty",
