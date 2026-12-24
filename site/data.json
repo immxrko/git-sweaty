@@ -5354,6 +5354,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21445406844",
       "year": 2026
+    },
+    {
+      "date": "2026-12-24",
+      "hour": 16,
+      "name": "Zwift - 60min Z2 Blocks",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21456665800",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -9319,6 +9328,15 @@
           "distance": 50409.1,
           "elevation_gain": 79.0,
           "moving_time": 5895.0
+        },
+        "2026-12-24": {
+          "activity_ids": [
+            "21456665800"
+          ],
+          "count": 1,
+          "distance": 31581.0,
+          "elevation_gain": 48.0,
+          "moving_time": 3706.0
         }
       },
       "Walk": {
@@ -10699,7 +10717,7 @@
       }
     }
   },
-  "generated_at": "2026-12-23T20:27:25.008062+00:00",
+  "generated_at": "2026-12-24T20:28:11.897883+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/172056440",
   "repo": "immxrko/git-sweaty",

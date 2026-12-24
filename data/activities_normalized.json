@@ -7733,5 +7733,18 @@
     "start_date_local": "2026-12-23T16:03:02Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 31581.0,
+    "elevation_gain": 48.0,
+    "id": "21456665800",
+    "moving_time": 3706.0,
+    "name": "Zwift - 60min Z2 Blocks",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-24T16:14:23Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
