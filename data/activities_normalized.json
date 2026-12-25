@@ -7746,5 +7746,18 @@
     "start_date_local": "2026-12-24T16:14:23Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 5396.5,
+    "elevation_gain": 560.4,
+    "id": "21464142230",
+    "moving_time": 3938.0,
+    "name": "Skiabfahrt am Morgen",
+    "raw_activity_type": "AlpineSki",
+    "raw_type": "AlpineSki",
+    "start_date_local": "2026-12-25T10:32:18Z",
+    "type": "AlpineSki",
+    "year": 2026
   }
 ]
