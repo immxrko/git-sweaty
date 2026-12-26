@@ -5372,6 +5372,15 @@
       "type": "AlpineSki",
       "url": "https://www.strava.com/activities/21464142230",
       "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 19,
+      "name": "Abendlauf",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21477130781",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -7862,6 +7871,15 @@
           "distance": 29041.7,
           "elevation_gain": 212.0,
           "moving_time": 10572.0
+        },
+        "2026-12-26": {
+          "activity_ids": [
+            "21477130781"
+          ],
+          "count": 1,
+          "distance": 6674.9,
+          "elevation_gain": 33.0,
+          "moving_time": 2404.0
         }
       },
       "Soccer": {
@@ -10735,7 +10753,7 @@
       }
     }
   },
-  "generated_at": "2026-12-25T20:24:54.645947+00:00",
+  "generated_at": "2026-12-26T19:16:44.264436+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/172056440",
   "repo": "immxrko/git-sweaty",
