@@ -7772,5 +7772,18 @@
     "start_date_local": "2026-12-26T19:19:57Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21485403423",
+    "moving_time": 3445.0,
+    "name": "Gewichtstraining am Nachmittag",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-27T13:23:38Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
