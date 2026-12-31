@@ -7785,5 +7785,18 @@
     "start_date_local": "2026-12-27T13:23:38Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 5366.7,
+    "elevation_gain": 15.0,
+    "id": "21531755255",
+    "moving_time": 1386.0,
+    "name": "Silvesterlauf",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-31T11:02:02Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
