@@ -5408,6 +5408,15 @@
       "type": "WeightTraining",
       "url": "https://www.strava.com/activities/21547238239",
       "year": 2027
+    },
+    {
+      "date": "2027-01-02",
+      "hour": 17,
+      "name": "Zwift - 1:30@Z2",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21560280141",
+      "year": 2027
     }
   ],
   "aggregates": {
@@ -10798,6 +10807,17 @@
       }
     },
     "2027": {
+      "VirtualRide": {
+        "2027-01-02": {
+          "activity_ids": [
+            "21560280141"
+          ],
+          "count": 1,
+          "distance": 47874.8,
+          "elevation_gain": 73.0,
+          "moving_time": 5434.0
+        }
+      },
       "WeightTraining": {
         "2027-01-01": {
           "activity_ids": [
@@ -10811,7 +10831,7 @@
       }
     }
   },
-  "generated_at": "2027-01-01T21:35:19.409358+00:00",
+  "generated_at": "2027-01-02T19:52:39.608489+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/172056440",
   "repo": "immxrko/git-sweaty",
